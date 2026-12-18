@@ -146,5 +146,7 @@ FORM search_quotation .
 ENDFORM.
 ```
 
+### 트러블슈팅 기록
+<img width="683" height="563" alt="image" src="https://github.com/user-attachments/assets/da5f3b67-5225-49c5-8f07-ba21a5a89ef5" />
 
 
